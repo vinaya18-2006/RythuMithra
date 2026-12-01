@@ -1,0 +1,14 @@
+services:
+  rythumitra-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rythumitra-ai
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOST=0.0.0.0
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    restart: unless-stopped

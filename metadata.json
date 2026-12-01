@@ -1,0 +1,6 @@
+{
+  "name": "RythuMitra AI",
+  "description": "Your Personal Voice-First Farm Companion — multilingual voice-enabled agricultural guidance in Telugu, English, and Hindi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
